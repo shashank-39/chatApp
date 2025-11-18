@@ -31,7 +31,7 @@ py manage.py runserver
 
 ## Authors
 
-* **Ishank Soni** - [sherlock8696](https://github.com/ishanksoni)
+* **Shashank Soni** - [shashank-39](https://github.com/shashank-39)
 
 
 ## License
